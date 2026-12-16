@@ -1,4 +1,4 @@
-# Supply-Chain-Reliability-Analyzer-
+# Supply-Chain-Reliability-Analyzer
 Учебный проект "Анализатор надежности цепи поставок"
 
 **Автор:** Рубцов Александр Михайлович
