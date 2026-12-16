@@ -1,7 +1,7 @@
 # Supply-Chain-Reliability-Analyzer-
 Учебный проект "Анализатор надежности цепи поставок"
 
-**Автор:** Рубцов Александр Михайлович, М-2547
+**Автор:** Рубцов Александр Михайлович
 
 ### Ссылка на Colab
 [Открыть блокнот в Google Colab](https://colab.research.google.com/drive/1qWn3nYuuIw1ncXOory6tCTJ30LfcoNnZ)
