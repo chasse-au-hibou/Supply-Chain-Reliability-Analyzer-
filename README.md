@@ -6,6 +6,8 @@
 ### Ссылка на Colab
 [Открыть блокнот в Google Colab](https://colab.research.google.com/drive/1qWn3nYuuIw1ncXOory6tCTJ30LfcoNnZ)
 
+#### Ссылка на GitHub
+[Открыть репозиторий в GitHub](https://github.com/chasse-au-hibou/Supply-Chain-Reliability-Analyzer-)
 
 #### Описание
 
